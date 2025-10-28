@@ -1,0 +1,45 @@
+.signup-form {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 32px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+@media (max-width: 600px) {
+  .signup-form { padding: 20px 8px; max-width: 95vw; }
+}
+.signup-form h2 { text-align: center; margin-bottom: 22px; }
+.form-group { margin-bottom: 21px; }
+.form-group label { display: block; font-weight: 500; margin-bottom: 7px; }
+.input-wrapper { display: flex; align-items: center; }
+input {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: 5px;
+  border: 1.5px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.22s;
+}
+input.success { border-color: #30b15b; }
+input.error { border-color: #d7564d; }
+.error-msg {
+  display: block;
+  color: #d7564d;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.submit-btn {
+  width: 100%;
+  background: #3e80ef;
+  color: #fff;
+  border: none;
+  font-size: 17px;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-top: 10px;
+  transition: background 0.18s;
+  cursor: pointer;
+}
+.submit-btn:disabled { background: #ccc; cursor: not-allowed; }
